@@ -1,4 +1,5 @@
 <!-- BEGIN:nextjs-agent-rules -->
+
 # This is NOT the Next.js you know
 
 This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` before writing any code. Heed deprecation notices.
@@ -18,3 +19,5 @@ This version has breaking changes — APIs, conventions, and file structure may 
 - **Path alias:** `@/*` → project root
 
 Prefer App Router conventions (`app/`), Server Components by default, and the minimum code needed for the feature.
+
+Do not use Superpowers workflows in this repo (no brainstorming gates, design specs under `docs/superpowers`, or formal implementation plans). Implement directly from the request.
