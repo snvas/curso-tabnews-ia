@@ -1,36 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# curso-tabnews-ia
 
-## Getting Started
+Página em construção do TabNews: a mensagem de reconstrução, o total de conteúdos publicados e um link para o site oficial.
 
-First, run the development server:
+**Produção:** [https://curso-tabnews-ia-ten.vercel.app/](https://curso-tabnews-ia-ten.vercel.app/)
+
+O total vem da API pública do TabNews (`/api/v1/contents`) e é revalidado a cada 60 segundos. Se a API não responder, a página continua no ar com um aviso no lugar do número.
+
+## Stack
+
+- [Next.js](https://nextjs.org) 16 (App Router) e React 19
+- TypeScript
+- CSS em `app/globals.css`
+- ESLint e Prettier
+- Husky e lint-staged no pre-commit
+
+## Desenvolvimento
+
+Requisitos: Node.js 22.22 ou mais recente e npm.
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abra [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| Comando          | O que faz                          |
+| ---------------- | ---------------------------------- |
+| `npm run dev`    | Sobe o servidor de desenvolvimento |
+| `npm run build`  | Gera o build de produção           |
+| `npm run start`  | Serve o build                      |
+| `npm run lint`   | Roda o ESLint                      |
+| `npm run format` | Formata o projeto com o Prettier   |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+No `git commit`, o pre-commit roda o ESLint e o Prettier só nos arquivos que estão no stage.
 
-## Learn More
+## Deploy
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+A produção está na [Vercel](https://vercel.com), no endereço acima.
