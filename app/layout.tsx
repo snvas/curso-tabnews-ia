@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "TabNews — Em construção",
+  title: "TabNews — quebrada de propósito",
   description:
     "Estamos reconstruindo o TabNews, um lugar na internet para quem trabalha com tecnologia.",
 };
