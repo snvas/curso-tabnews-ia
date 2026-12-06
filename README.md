@@ -12,6 +12,7 @@ O total vem da API pública do TabNews (`/api/v1/contents`) e é revalidado a ca
 - TypeScript
 - CSS em `app/globals.css`
 - ESLint e Prettier
+- Vitest
 - Husky e lint-staged no pre-commit
 
 ## Desenvolvimento
@@ -25,13 +26,14 @@ npm run dev
 
 Abra [http://localhost:3000](http://localhost:3000).
 
-| Comando          | O que faz                          |
-| ---------------- | ---------------------------------- |
-| `npm run dev`    | Sobe o servidor de desenvolvimento |
-| `npm run build`  | Gera o build de produção           |
-| `npm run start`  | Serve o build                      |
-| `npm run lint`   | Roda o ESLint                      |
-| `npm run format` | Formata o projeto com o Prettier   |
+| Comando          | O que faz                                                         |
+| ---------------- | ----------------------------------------------------------------- |
+| `npm run dev`    | Sobe o servidor de desenvolvimento                                |
+| `npm run build`  | Gera o build de produção                                          |
+| `npm run start`  | Serve o build                                                     |
+| `npm run lint`   | Roda o ESLint                                                     |
+| `npm run format` | Formata o projeto com o Prettier                                  |
+| `npm test`       | Gera o build, sobe o servidor, roda o Vitest e desliga o servidor |
 
 No `git commit`, o pre-commit roda o ESLint e o Prettier só nos arquivos que estão no stage.
 
