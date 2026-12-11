@@ -9,20 +9,23 @@
     "lint": "eslint",
     "format": "prettier --write .",
     "prepare": "husky",
-    "start:test": "next start -p 3001",
+    "start:test": "node --env-file-if-exists=.env.development node_modules/next/dist/bin/next start -p 3001",
     "test:run": "vitest run",
     "test": "npm run build && start-server-and-test start:test http-get://127.0.0.1:3001 test:run"
   },
   "dependencies": {
     "next": "16.2.12",
+    "pg": "^8.23.1",
     "react": "19.2.4",
     "react-confetti": "^6.4.0",
     "react-dom": "19.2.4"
   },
   "devDependencies": {
     "@types/node": "^24.19.4",
+    "@types/pg": "^8.23.1",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "@vitest/eslint-plugin": "1.6.27",
     "eslint": "^9",
     "eslint-config-next": "16.2.12",
     "eslint-config-prettier": "^10.1.9",

@@ -21,3 +21,11 @@ This version has breaking changes — APIs, conventions, and file structure may 
 Prefer App Router conventions (`app/`), Server Components by default, and the minimum code needed for the feature.
 
 Do not use Superpowers workflows in this repo (no brainstorming gates, design specs under `docs/superpowers`, or formal implementation plans). Implement directly from the request.
+
+## Tests
+
+Every route needs an end-to-end test that hits the real server and the real database. Do not mock the server, the database client, or query results, and do not substitute an in-memory database.
+
+- Put the test in `tests/` and run it with `npm test`. That script builds the app, starts `next start`, and Vitest calls that process with `fetch` through `BASE_URL`. Do not import the route and call it in-process.
+- The database is the Postgres instance in `DATABASE_URL`. When the route reads or writes it, the test must exercise that behavior through the running server and assert on the real result.
+- A route that does not touch the database still needs an end-to-end test against the real server. Ship the test in the same change as the route.
