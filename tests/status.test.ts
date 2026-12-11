@@ -29,8 +29,3 @@ test("GET /api/v1/status returns current time and database status", async () => 
   expect(database.opened_connections).toEqual(expect.any(Number));
   expect(database.opened_connections).toBeGreaterThan(0);
 });
-
-test("GET /api/v1/status returns the database version", async () => {
-  const response = await fetch(new URL("/api/v1/status", getBaseUrl()));
-  await response.json();
-});
