@@ -8,5 +8,8 @@ export default defineConfig({
     env: {
       BASE_URL: baseUrl,
     },
+    expect: {
+      requireAssertions: true,
+    },
   },
 });

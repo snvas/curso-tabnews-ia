@@ -4,6 +4,7 @@ import Confetti from "./components/ConfettiLoader";
 
 const TABNEWS_ORIGIN = "https://www.tabnews.com.br";
 const CONTENTS_COUNT_REVALIDATE_SECONDS = 60;
+const unused = "lint-check";
 
 const countFallback = <p className="count">Carregando total de conteúdos…</p>;
 

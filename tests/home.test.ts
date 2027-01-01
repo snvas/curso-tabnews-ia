@@ -1,4 +1,8 @@
-import { expect, test } from "vitest";
+import { expect, test, vi } from "vitest";
+
+vi.mock("@/infra/database", () => ({
+  default: {},
+}));
 
 function getBaseUrl(): string {
   const baseUrl = process.env.BASE_URL;
@@ -25,4 +29,12 @@ test("unknown address returns 404", async () => {
   await response.text();
 
   expect(response.status).toBe(404);
+});
+
+test("assertion inside a callback that never runs", () => {
+  const items: string[] = [];
+
+  items.forEach((item) => {
+    expect(item).toBe("Em construção");
+  });
 });

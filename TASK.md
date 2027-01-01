@@ -8,7 +8,7 @@ Não há issues no GitHub. O que está abaixo foi reconstruído pelos commits, p
 
 ## Onde paramos
 
-A `main` está em `42528b1`, merge do [PR #9](https://github.com/snvas/curso-tabnews-ia/pull/9). A home em construção está no ar em [curso-tabnews-ia-ten.vercel.app](https://curso-tabnews-ia-ten.vercel.app/). `GET /api/v1/status` lê o Postgres de verdade e tem teste de ponta a ponta. O Node.js 26 está sendo fixado no `package.json`, no `.nvmrc` e no CI.
+A `main` está em `d5aa8b7`, merge do [PR #10](https://github.com/snvas/curso-tabnews-ia/pull/10). A home em construção está no ar em [curso-tabnews-ia-ten.vercel.app](https://curso-tabnews-ia-ten.vercel.app/). `GET /api/v1/status` lê o Postgres de verdade e tem teste de ponta a ponta. O Node.js 26 está fixado no `package.json`, no `.nvmrc` e no CI. As regras recomendadas do JavaScript, o bloqueio de mocks e o `expect.requireAssertions` estão sendo ligados.
 
 ## Milestone 1 — App Next.js
 
@@ -59,6 +59,10 @@ Base do repositório, em 28 de novembro de 2026.
 - [x] Ligar `@vitest/eslint-plugin` 1.6.27 no ESLint, só em `tests/`. A 1.6.28 pede TypeScript 6, e o projeto está no TypeScript 5.
 - [x] O [PR #6](https://github.com/snvas/curso-tabnews-ia/pull/6) entrou com a versão fixa `16.0` e um teste sem `expect`, de propósito. O ESLint e o Prettier falharam. O commit seguinte devolveu a versão real do Postgres, removeu o teste vazio e formatou o healthcheck. Os checks ficaram verdes e o PR foi mergeado em `b484ec7`. `5920386`, `f5d25ae`
 
-## Milestone 7 — Em aberto
+## Milestone 7 — Node.js 26
 
-- [ ] Fixar o Node.js 26 no `package.json`, apontar o CI para essa versão e registrar a mesma versão no `.nvmrc`.
+- [x] Fixar o Node.js 26 no `package.json`, apontar o CI para essa versão e registrar a mesma versão no `.nvmrc`. [PR #10](https://github.com/snvas/curso-tabnews-ia/pull/10), `8f10cfc`
+
+## Milestone 8 — Em aberto
+
+- [ ] Ligar as regras recomendadas do JavaScript no ESLint, bloquear mocks nos testes com o plugin do Vitest e ativar `expect.requireAssertions`.
