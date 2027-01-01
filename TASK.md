@@ -8,7 +8,7 @@ Não há issues no GitHub. O que está abaixo foi reconstruído pelos commits, p
 
 ## Onde paramos
 
-A `main` está em `b484ec7`, merge do [PR #6](https://github.com/snvas/curso-tabnews-ia/pull/6). A home em construção está no ar em [curso-tabnews-ia-ten.vercel.app](https://curso-tabnews-ia-ten.vercel.app/). `GET /api/v1/status` lê o Postgres de verdade e tem teste de ponta a ponta. A próxima etapa ainda não está escrita aqui.
+A `main` está em `42528b1`, merge do [PR #9](https://github.com/snvas/curso-tabnews-ia/pull/9). A home em construção está no ar em [curso-tabnews-ia-ten.vercel.app](https://curso-tabnews-ia-ten.vercel.app/). `GET /api/v1/status` lê o Postgres de verdade e tem teste de ponta a ponta. O Node.js 26 está sendo fixado no `package.json`, no `.nvmrc` e no CI.
 
 ## Milestone 1 — App Next.js
 
@@ -61,4 +61,4 @@ Base do repositório, em 28 de novembro de 2026.
 
 ## Milestone 7 — Em aberto
 
-Nada definido ainda. A próxima tarefa entra aqui.
+- [ ] Fixar o Node.js 26 no `package.json`, apontar o CI para essa versão e registrar a mesma versão no `.nvmrc`.
