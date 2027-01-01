@@ -32,7 +32,7 @@ export async function GET() {
     updated_at: updatedAt,
     dependencies: {
       database: {
-        version: "16.0",
+        version: database.version,
         max_connections: database.max_connections,
         opened_connections: database.opened_connections,
       },
