@@ -17,7 +17,7 @@ O total vem da API pública do TabNews (`/api/v1/contents`) e é revalidado a ca
 
 ## Desenvolvimento
 
-Requisitos: Node.js 22.22 ou mais recente e npm.
+Requisitos: Node.js 26 e npm. Com nvm, `nvm use` lê o `.nvmrc`.
 
 ```bash
 npm install
