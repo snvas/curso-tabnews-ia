@@ -22,6 +22,15 @@ Prefer App Router conventions (`app/`), Server Components by default, and the mi
 
 Do not use Superpowers workflows in this repo (no brainstorming gates, design specs under `docs/superpowers`, or formal implementation plans). Implement directly from the request.
 
+## GitHub Flow
+
+Follow GitHub Flow for every change.
+
+- Start from an updated `main`.
+- Create a branch from that `main`, commit the work, and open a pull request.
+- Merge through the pull request. Do not push directly to `main`.
+- After the merge, delete the local branch and the remote branch.
+
 ## Tests
 
 Every route needs an end-to-end test that hits the real server and the real database. Do not mock the server, the database client, or query results, and do not substitute an in-memory database.
