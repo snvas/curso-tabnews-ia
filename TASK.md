@@ -8,7 +8,7 @@ Não há issues no GitHub. O que está abaixo foi reconstruído pelos commits, p
 
 ## Onde paramos
 
-A `main` está em `d5aa8b7`, merge do [PR #10](https://github.com/snvas/curso-tabnews-ia/pull/10). A home em construção está no ar em [curso-tabnews-ia-ten.vercel.app](https://curso-tabnews-ia-ten.vercel.app/). `GET /api/v1/status` lê o Postgres de verdade e tem teste de ponta a ponta. O Node.js 26 está fixado no `package.json`, no `.nvmrc` e no CI. As regras recomendadas do JavaScript, o bloqueio de mocks e o `expect.requireAssertions` estão sendo ligados.
+A `main` está em `d5aa8b7`, merge do [PR #10](https://github.com/snvas/curso-tabnews-ia/pull/10). A home em construção está no ar em [curso-tabnews-ia-ten.vercel.app](https://curso-tabnews-ia-ten.vercel.app/). `GET /api/v1/status` lê o Postgres de verdade e tem teste de ponta a ponta. O Node.js 26 está fixado no `package.json`, no `.nvmrc` e no CI. O ESLint usa as regras recomendadas do JavaScript, bloqueia mocks nos testes e o Vitest exige asserção em todo teste.
 
 ## Milestone 1 — App Next.js
 
@@ -63,6 +63,6 @@ Base do repositório, em 28 de novembro de 2026.
 
 - [x] Fixar o Node.js 26 no `package.json`, apontar o CI para essa versão e registrar a mesma versão no `.nvmrc`. [PR #10](https://github.com/snvas/curso-tabnews-ia/pull/10), `8f10cfc`
 
-## Milestone 8 — Em aberto
+## Milestone 8 — Lint e asserções
 
-- [ ] Ligar as regras recomendadas do JavaScript no ESLint, bloquear mocks nos testes com o plugin do Vitest e ativar `expect.requireAssertions`.
+- [x] Ligar as regras recomendadas do JavaScript no ESLint, bloquear mocks nos testes com o plugin do Vitest e ativar `expect.requireAssertions`. O [PR #11](https://github.com/snvas/curso-tabnews-ia/pull/11) entrou de propósito com uma variável não usada, um mock e um teste cujo `expect` nunca executa. O ESLint e o Vitest falharam e o merge ficou bloqueado. O commit seguinte removeu esses erros.
